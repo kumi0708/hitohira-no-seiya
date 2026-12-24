@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ひとひらの聖夜</title>
+<meta name="description" content="Three.jsとコードだけで作ったクリスマス短編映画。再生中も好きな角度から眺められます。">
+<meta property="og:title" content="ひとひらの聖夜"><meta property="og:description" content="Three.jsとコードだけで作ったクリスマス短編映画。再生中も好きな角度から眺められます。"><meta property="og:type" content="website"><meta property="og:image" content="https://kumi0708.github.io/hitohira-no-seiya/docs/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--ink:#eef4ff;--dim:#a9bbdc;--night:#070d1d;--gold:#f3c66f}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#03060f;overflow:hidden;color:var(--ink);font:15px/1.6 "Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif}
+#stage{position:fixed;inset:0;display:grid;place-items:center}canvas{display:block;width:min(100vw,177.78vh);height:min(100vh,56.25vw);touch-action:none}
+body.free canvas{cursor:grab}body.free canvas:active{cursor:grabbing}body.idle canvas{cursor:none}
+#start{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;padding:0 24px max(7vh,28px);text-align:center;background:linear-gradient(transparent 45%,rgba(3,6,15,.82))}
+#start h1{margin:0 0 6px;font:300 clamp(30px,5vw,60px)/1.2 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;letter-spacing:.28em;text-indent:.28em;text-shadow:0 0 28px rgba(120,180,255,.8)}canvas{opacity:0;transition:opacity 1.2s}body.ready canvas{opacity:1}
+#start p{margin:0;color:var(--dim);max-width:36em;text-wrap:balance}
+button,select{font:inherit;color:var(--ink);background:rgba(20,32,62,.72);border:1px solid rgba(169,187,220,.34);border-radius:6px;padding:7px 13px;cursor:pointer;white-space:nowrap}button:hover:not(:disabled),select:hover{background:rgba(44,64,112,.85)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button[aria-pressed=true]{background:var(--gold);color:#231500;border-color:var(--gold)}
+#go{font-size:18px;padding:12px 38px;background:var(--gold);color:#231500;border:0;font-weight:600}#go:disabled{background:rgba(20,32,62,.8);color:var(--dim);cursor:wait}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:34px 20px 16px;background:linear-gradient(transparent,rgba(3,6,15,.86));transition:opacity .35s}#bar[hidden]{display:none}body.idle #bar:not(:focus-within),body.idle #snd{opacity:0}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.sp{flex:1}#time{font-variant-numeric:tabular-nums;color:var(--dim);margin:0 6px}
+#seek{appearance:none;width:100%;height:22px;margin:0 0 8px;background:none;cursor:pointer}#seek::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--gold) var(--p,0%),rgba(169,187,220,.35) var(--p,0%))}#seek::-webkit-slider-thumb{appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:var(--gold)}#seek::-moz-range-track{height:4px;background:rgba(169,187,220,.35)}#seek::-moz-range-progress{height:4px;background:var(--gold)}#seek::-moz-range-thumb{width:14px;height:14px;border:0;background:var(--gold)}
+#snd{position:fixed;top:14px;left:18px;color:var(--dim);font-size:13px;transition:opacity .6s;pointer-events:none}#snd.gone{opacity:0}#hint{display:none;color:var(--dim);font-size:13px;margin:8px 0 0}body.free #hint{display:block}#reset{display:none}body.free #reset{display:inline-block}
+body:not(.player) canvas{opacity:1}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div id="stage"><canvas id="c" aria-label="クリスマス短編映画の画面"></canvas></div>
+<div id="snd" role="status">音楽を準備中…</div>
+<div id="start"><h1>ひとひらの聖夜</h1><button id="go" disabled>雪の村を組み立て中…</button><p>約2分40秒。再生中も一時停止中も、画面をドラッグすると好きな角度から眺められます。</p></div>
+<div id="bar" hidden><input id="seek" type="range" min="0" step="0.05" value="0" aria-label="再生位置">
+<div class="row"><button id="play">再生</button><span id="time"></span><button id="mute" aria-pressed="false">音を消す</button><span class="sp"></span><button id="reset">視点を戻す</button><button id="free" aria-pressed="false">自由視点</button><select id="q" aria-label="画質"><option value="0" selected>画質 自動</option><option value="540">画質 軽い</option><option value="720">画質 標準</option><option value="1080">画質 高い</option></select><button id="full">全画面</button></div>
+<p id="hint">ドラッグで回転、ホイールで拡大縮小、右ドラッグ（またはShift＋ドラッグ）で移動。W A S D と Q E でも動けます。R で視点を戻し、F で自由視点を切り替えます。</p></div>
+<script>/*BUNDLE*/</script></body></html>

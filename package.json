@@ -1,0 +1,15 @@
+{
+  "name": "hitohira-no-seiya",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs --min",
+    "render": "node tools/render.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "mediabunny": "^1.66.8",
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0"
+  }
+}
