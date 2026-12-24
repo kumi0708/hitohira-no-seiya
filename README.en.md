@@ -9,6 +9,7 @@ A Christmas short film made with Three.js, 2 minutes 38 seconds long. It uses no
 ## Watch
 
 - **[Play it in your browser](https://kumi0708.github.io/hitohira-no-seiya/)** and look around from any angle. Chrome on a computer works best (WebGL2 required). The player's controls are in Japanese.
+- **[Download the MP4](https://github.com/kumi0708/hitohira-no-seiya/releases/latest)**: 1920×1080, 30 fps, with sound. The camera is fixed.
 
 The browser version takes about 10 seconds to prepare the scenes and about 30 seconds to synthesize the music. If you start before the music is ready, it joins in partway through.
 
@@ -39,8 +40,35 @@ The browser version takes about 10 seconds to prepare the scenes and about 30 se
 <td width="50%"><img src="docs/11-chimney.jpg" alt="Presents go down the chimney"><br>Presents go down the chimney</td>
 <td width="50%"><img src="docs/12-lighting.jpg" alt="Sparks of light wrap around the tree"><br>Sparks of light wrap around the tree</td>
 </tr>
+<tr>
+<td width="50%"><img src="docs/13-fireworks.jpg" alt="The whole village lights up, and fireworks follow"><br>The whole village lights up, and fireworks follow</td>
+<td width="50%"><img src="docs/14-writing.jpg" alt="Santa writes across the night sky"><br>Santa writes across the night sky</td>
+</tr>
 </table>
 
+<details>
+<summary><b>Spoilers ahead: watch the film before opening this</b></summary>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/15-giant.jpg" alt="A giant face beyond the sky"><br>A giant face beyond the sky</td>
+<td width="50%"><img src="docs/16-wink.jpg" alt="The village was inside Santa’s snow globe"><br>The village was inside Santa’s snow globe</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/17-wave.jpg" alt="A wave to you"><br>A wave to you</td>
+<td width="50%"><img src="docs/18-room.jpg" alt="A lodge with a fireplace and a tree"><br>A lodge with a fireplace and a tree</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/19-zoom.jpg" alt="The lodge is in the village too: an endless zoom"><br>The lodge is in the village too: an endless zoom</td>
+<td width="50%"><img src="docs/20-ending.jpg" alt="Merry Christmas"><br>Merry Christmas</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/free-room.jpg" alt="Looking around the lodge in free view"><br>Looking around the lodge in free view</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+</details>
 
 ## Free view
 

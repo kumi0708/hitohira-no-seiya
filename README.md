@@ -9,6 +9,7 @@ Three.jsで作った、2分38秒のクリスマス短編映画です。画像、
 ## 見る
 
 - **[ブラウザで再生する](https://kumi0708.github.io/hitohira-no-seiya/)**：好きな角度から眺められます。パソコンのChromeがおすすめです（WebGL2が必要）。
+- **[MP4をダウンロードする](https://github.com/kumi0708/hitohira-no-seiya/releases/latest)**：1920×1080、毎秒30コマ、音付きです。視点は固定です。
 
 ブラウザ版は、場面の準備に10秒ほど、音楽の合成に30秒ほどかかります。音楽が間に合わないときは、できあがりしだい途中から鳴り始めます。
 
@@ -39,8 +40,35 @@ Three.jsで作った、2分38秒のクリスマス短編映画です。画像、
 <td width="50%"><img src="docs/11-chimney.jpg" alt="贈り物は煙突へ"><br>贈り物は煙突へ</td>
 <td width="50%"><img src="docs/12-lighting.jpg" alt="光の粒がツリーを包む"><br>光の粒がツリーを包む</td>
 </tr>
+<tr>
+<td width="50%"><img src="docs/13-fireworks.jpg" alt="村じゅうが輝き、花火が上がる"><br>村じゅうが輝き、花火が上がる</td>
+<td width="50%"><img src="docs/14-writing.jpg" alt="サンタが夜空に文字を書く"><br>サンタが夜空に文字を書く</td>
+</tr>
 </table>
 
+<details>
+<summary><b>この先は結末の種明かしです。映画を見てから開いてください</b></summary>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/15-giant.jpg" alt="空の向こうに、巨大な顔"><br>空の向こうに、巨大な顔</td>
+<td width="50%"><img src="docs/16-wink.jpg" alt="村は、サンタの手の中のスノードームだった"><br>村は、サンタの手の中のスノードームだった</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/17-wave.jpg" alt="画面の向こうへ手を振る"><br>画面の向こうへ手を振る</td>
+<td width="50%"><img src="docs/18-room.jpg" alt="暖炉とツリーのある山荘"><br>暖炉とツリーのある山荘</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/19-zoom.jpg" alt="山荘もまた村の中にある。無限に続くズーム"><br>山荘もまた村の中にある。無限に続くズーム</td>
+<td width="50%"><img src="docs/20-ending.jpg" alt="メリークリスマス"><br>メリークリスマス</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/free-room.jpg" alt="自由視点で山荘の中を見回す"><br>自由視点で山荘の中を見回す</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+</details>
 
 ## 自由視点
 
